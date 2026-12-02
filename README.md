@@ -40,7 +40,7 @@
 ```
 
 ```text
-john@thekkudan
+john thekkudan
 --------------
 Role ........ CS undergrad @ BITS Pilani Dubai ('28)
 Focus ....... ML systems, LLM inference
